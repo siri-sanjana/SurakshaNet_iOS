@@ -1,0 +1,14 @@
+Pods/
+DerivedData/
+build/
+.DS_Store
+*.xcuserstate
+**/*.xcuserdatad/
+**/*.xcworkspace/xcuserdata/
+**/*.xcodeproj/xcuserdata/
+**/*.xcodeproj/project.xcworkspace/xcuserdata/
+*.dSYM/
+*.ipa
+.swiftpm/
+.build/
+*.mlmodelc/
